@@ -1,0 +1,198 @@
+startup_name,cohort,sector,tech,composite_score,success_label,predicted_label,predicted_prob_success,valuation,revenue,customers,employment,funds_raised
+Cropcoin Technologies Private Limited,2,AgriTech,IoT,0.6491320320357553,1,1,0.759,20.0,2.3,350.0,16.0,3.33
+Fruvetech Pvt Ltd,2,AgriTech,DeepTech,0.5695734768768477,1,1,0.653,40.0,0.41,600.0,9.0,1.8
+Nudgetech Solutions Pvt. Ltd.,2,AgriTech,Blockchain,0.6018908119370776,1,1,0.774,40.0,40.0,18.0,15.0,0.85
+Verdantonehealth Private Limited,2,AgriTech,Robotics,0.5179555074025222,1,1,0.657,22.0,0.18,450.0,19.0,1.4
+Dhi Sathi Robotics Private Limited,2,AgriTech,Robotics,0.4057607216709809,0,1,0.657,25.0,0.2735,6.0,10.0,3.12
+Organikness Pvt Ltd,2,AgriTech,Robotics,0.5716367837567441,1,1,0.657,36.0,5.3,14.0,8.0,
+AkinAnalytics,2,Aerospace & Defense,DeepTech,0.6228422455124372,1,0,0.447,160.0,0.6,3.0,25.0,4.23
+Planetgreen Tech and Trade Pvt. Ltd.,2,AgriTech,Blockchain,0.611882285543885,1,1,0.774,20.0,5.75,125.0,9.0,3.35
+Gadget guruz,2,Electronics,IoT,0.5750493566826093,1,1,0.636,125.0,0.07,800.0,25.0,1.25
+Blurgs Innovations Private Limited,2,Aerospace & Defense,DeepTech,0.3685924003266296,0,0,0.447,30.0,0.21,5.0,13.0,1.0
+Rapture Innovation Labs Pvt. Ltd.,2,CleanTech,DeepTech,0.8570812440791143,1,0,0.427,50.0,1.84,3109.0,38.0,6.5
+Spacemancraft Private Limited,2,Aerospace & Defense,DeepTech,0.3148991077912647,0,0,0.447,25.0,0.0,0.0,5.0,0.95
+Blinc Smart Homes pvt. lyd.,2,Other,Electronics,0.4009279905861385,0,0,0.383,18.0,0.05,50.0,2.0,1.79
+Torus robotics,2,CleanTech,Robotics,0.6343291027050298,1,1,0.708,35.0,0.28,29.0,25.0,6.48
+Vicharak Computers PVT LTD,2,ConsumerTech,DeepTech,0.6704723988486931,1,1,0.701,100.0,0.05,200.0,60.0,2.5
+SpaceFields Pvt Ltd,2,Aerospace & Defense,DeepTech,0.6927665150474874,1,0,0.447,125.0,0.1451102,11.0,21.0,10.82
+Renewagri Om Ecommerce Private Limited,2,AgriTech,IoT,0.5371459059165603,1,1,0.759,26.0,1.57,2170.0,2.0,1.681
+Blujay Robotics Private Limited,2,Other,Robotics,0.6594646850026155,1,1,0.595,253.3,11.34,10.0,150.0,1.0
+VisionXcel Technologies Private Limited,2,Logistics,DeepTech,0.390922204768867,0,0,0.345,30.0,0.66,3.0,15.0,0.55
+Airbuddy Aerospace,2,CleanTech,DeepTech,0.27702076101503287,0,0,0.427,30.0,0.013,6.0,10.0,0.4
+Blinq Mobility Private Limited,2,CleanTech,DeepTech,0.5420273044336714,1,0,0.427,50.0,0.0,3.0,12.0,4.39
+F2DF Pvt Ltd,2,AgriTech,DeepTech,0.7472614339875852,1,1,0.653,50.0,23.0,500000.0,18.0,0.95
+Telosa Services Pvt Ltd,2,EnterpriseTech,AI/ML,0.3623230966808847,0,0,0.389,15.0,0.36,35.0,10.0,0.6
+Froots Technologies Pvt Ltd,2,AgriTech,AI/ML,0.40131785018323907,0,1,0.508,21.9,0.155,5.0,20.0,1.58
+PlebC Innovations Private Limited,2,HealthTech,Robotics,0.31749678900299444,0,0,0.35,30.0,0.007,3.0,8.0,2.0
+LexSmart Technologies Pvt Ltd,2,Other,AI/ML,0.7717034577989634,1,1,0.576,38.5,97.2,40.0,35.0,0.0
+iMumz (Legal Name- Pruoo Healthcare Technologies Private Limited),2,HealthTech,IoT,0.950138169746013,1,1,0.527,90.0,9.0,1650000.0,115.0,10.0
+GSharp Media Private Limited,2,Other,AI/ML,0.9408681756665894,1,1,0.576,160.0,44.52,8150.0,30.0,17.0
+XPLRN Pvt. Ltd.,2,Other,Robotics,0.6791614131749624,1,1,0.595,90.0,0.3516,5000.0,12.0,0.0
+Adiabatic Technologies Private Limited,2,Other,Semiconductor,0.5969419008855008,1,1,0.52,30.0,0.6,260.0,16.0,1.7
+Maini Renewables Pvt Ltd,2,CleanTech,IoT,0.35005875009179704,0,1,0.588,0.0,4.2,2.0,5.0,0.0
+RESPIRIT HEALTHCARE PRIVATE LIMITED,2,HealthTech,DeepTech,0.6840133359741203,1,1,0.558,33.27,0.85,,38.0,0.0
+CognifAI Solutions Private Limited,2,HealthTech,AI/ML,0.25165084949729144,0,0,0.398,12.05,,5.0,15.0,0.3
+SynerSense,2,HealthTech,Electronics,0.2766967652267278,0,0,0.329,17.74,,8.0,4.0,1.175
+CareOps Solutions Pvt. Ltd.,2,HealthTech,DeepTech,0.11296830741275184,0,1,0.558,9.54,,0.0,7.0,0.07
+Exobot Dynamics Pvt Ltd,2,HealthTech,Robotics,0.26985872187183046,0,0,0.35,10.0,,5.0,10.0,1.0
+SICHERN TECHNO HEALTH PRIVATE LIMITED (ALPHAION),2,HealthTech,Semiconductor,0.430022987139092,0,0,0.306,14.0,,2000.0,5.0,1.45
+Medblue Innovations Pvt Ltd,2,HealthTech,DeepTech,0.26126287820768984,0,1,0.558,12.05,0.15,7.0,10.0,0.0
+ASTA Health Tech,2,HealthTech,AI/ML,0.05320955227322268,0,0,0.398,3.7,,2.0,3.0,0.0
+Techthota Agritech Private Limited,2,AgriTech,IoT,0.3291538481998936,0,1,0.759,20.0,0.13156,2.0,7.0,5.81
+Bizprout Expert Systems Pvt Ltd,2,Other,AI/ML,0.5081578327998243,1,1,0.576,30.61,0.607,21.0,28.0,0.42
+Experimind Labs Private Limited,2,Other,Electronics,0.3761415972585834,0,0,0.383,10.5,0.56,24.0,9.0,1.17
+Basal Analytics Private Limited,2,EnterpriseTech,AI/ML,0.4998353641006207,0,0,0.389,21.0,2.1,4.0,21.0,1.2
+Bantan Technologies Private Limited,2,AgriTech,AI/ML,0.6435840533769592,1,1,0.508,40.0,0.9969,894.0,40.0,0.45
+LogicHive Solutions Private Limited,2,EnterpriseTech,IoT,0.5599485078335046,1,1,0.618,36.0,0.3,5.0,85.0,0.0
+ThirdAI Private Limited,2,HealthTech,IoT,0.41736474788909245,0,1,0.527,20.0,0.0,20000.0,7.0,0.38
+Amiraj Wahan Private Limited,2,Other,DeepTech,0.372695301402065,0,0,0.452,41.0,0.1672,12.0,7.0,0.8
+Unfluke Tech Private Limited,2,FinTech,AI/ML,0.3489629135806708,0,0,0.405,12.0,0.0346043,501.0,18.0,0.345
+Archanion Engineering Private Limited,2,Aerospace & Defense,DroneTech,0.19638913712498202,0,0,0.341,20.0,0.05,4.0,8.0,0.3
+LJ Clouds Private Limited,2,Logistics,AI/ML,0.4495199320601391,0,0,0.162,19.6,0.4585,20.0,18.0,1.2
+LW3 Pvt. Ltd.,2,CleanTech,DeepTech,0.3665534225266545,0,0,0.427,43.0,0.16,6.0,7.0,
+Indiesemic Private Limited,2,Aerospace & Defense,Semiconductor,0.7412465277413504,1,0,0.459,100.0,0.48,60.0,32.0,5.5
+MeMeraki Retail and Tech Pvt Ltd,2,ConsumerTech,AR/VR,0.700492477095253,1,1,0.684,18.0,4.5,20000.0,20.0,
+Interioverse Design Pvt Ltd,2,ConsumerTech,AR/VR,0.47995771058394987,0,1,0.684,26.0,1.1,20.0,7.0,
+DigiDxDoc Health Solutions Pvt. Ltd.,2,HealthTech,DeepTech,0.46755284037725103,0,1,0.558,50.0,0.48,12.0,15.0,0.4
+Akumen Artificial Intelligence Private Limited,2,HealthTech,Electronics,0.21777296777296778,0,0,0.329,10.0,0.0,0.0,8.0,
+Lark Finserv Private Limited,2,FinTech,AI/ML,0.5059883871075763,1,0,0.405,14.0,0.25,50.0,50.0,1.6
+Torchit Electronics Private Limited,2,Other,AI/ML,0.9218509110096832,1,1,0.576,110.0,12.8,1100000.0,110.0,3.5
+Profrea Smart Care,2,HealthTech,AI/ML,0.4364837972919782,0,0,0.398,10.0,1.13,62.0,11.0,0.15
+Genetico Research And Diagnostics Private Limited,2,HealthTech,AI/ML,0.5360621182608404,1,0,0.398,27.0,0.35,17.0,20.0,3.0
+Subconscious Compute Pvt Ltd,2,Other,AI/ML,0.5855356087125199,1,1,0.576,43.0,0.8,8.0,9.0,9.0
+Metabrix Labs Private Limited,2,EnterpriseTech,AI/ML,0.4839265990510758,0,0,0.389,40.0,0.56,7.0,8.0,2.86
+Oex Tech Solutions,2,EnterpriseTech,AI/ML,0.17876805699013235,0,0,0.389,2.0,0.2,15.0,2.0,0.0
+Unicornfinity Technologies Pvt Ltd,2,FinTech,AI/ML,0.38123843794696405,0,0,0.405,20.0,0.24,5.0,11.0,2.6
+Lightbulb (Mannatron Tech Private Limited),2,EnterpriseTech,AI/ML,0.7906601668902469,1,0,0.389,45.74,1.41,31.0,50.0,13.94
+Cureous Labs Private Limited,2,HealthTech,IoT,0.5861189599990364,1,1,0.527,25.0,0.96,15.0,45.0,5.31
+Munify,2,CleanTech,AI/ML,0.3863493992156693,0,1,0.614,20.0,4.2,3.0,8.0,0.84
+Evolv28 (Aether Mindtech Solutions Pvt Ltd),2,HealthTech,DeepTech,0.7197712418300654,1,1,0.558,51.0,0.0,0.0,25.0,13.5
+Ecoratings software solutions pvt ltd,2,EnterpriseTech,AI/ML,0.7385159466124437,1,0,0.389,51.12,1.1,10.0,50.0,11.5
+Twisynt Technologies Private Limited,2,HealthTech,AI/ML,0.14050558495002938,0,0,0.398,10.0,0.0,0.0,5.0,0.45
+Renify Technologies Private Limited,2,HealthTech,AI/ML,0.2946369625291194,0,0,0.398,10.0,0.0,0.0,4.0,2.92
+FLH Kleanair And Klean Energy India Private Limited,2,HealthTech,IoT,0.21146651702207261,0,1,0.527,13.0,0.0,0.0,8.0,0.4
+IMRobonix Private Limited,2,HealthTech,Robotics,0.5501443001443002,1,0,0.35,25.0,0.0,0.0,14.0,2.88
+Value1 Tech Innovations Private Limited,2,HealthTech,Robotics,0.4607383357383357,0,0,0.35,20.0,0.0,0.0,15.0,0.0
+Showbay Technologies Private Limited,2,HealthTech,Blockchain,0.3613450782651047,0,0,0.422,20.0,0.1215,10.0,26.0,0.5
+Velforge Technologies Private Limited,2,AgriTech,Robotics,0.143204532093421,0,1,0.657,15.0,0.0,0.0,3.0,0.4
+Xarwin Technologies Private Limited,2,AgriTech,Electronics,0.16819051041897484,0,0,0.478,10.0,0.0,10.0,3.0,0.4
+MadVR Solutions Private Limited,2,HealthTech,AR/VR,0.5408735748678467,1,1,0.554,40.0,0.47,6.0,24.0,2.37
+Samaritan AI Pvt Ltd,2,HealthTech,IoT,0.24397413286302175,0,1,0.527,30.0,0.0,0.0,5.0,0.25
+Cartosense Private Limited,2,HealthTech,AI/ML,0.37843931945973514,0,0,0.398,62.0,0.31,1.0,7.0,1.34
+Vyuuha Med Data Pvt Ltd,2,HealthTech,DeepTech,0.5650657584563732,1,1,0.558,100.0,0.15,10.0,10.0,0.0
+Velectron labs,2,HealthTech,IoT,0.47090187113319965,0,1,0.527,15.0,0.08,450.0,34.0,1.1
+ROPODS,2,HealthTech,AI/ML,0.6485149971160105,1,0,0.398,61.892505,0.1285,80.0,19.0,6.5
+Wundrsight Private Limited,2,HealthTech,AI/ML,0.5492855622179261,1,0,0.398,30.0,0.6,20.0,12.0,4.0
+Cellverse Pvt Limited,2,HealthTech,AI/ML,0.3209009173979432,0,0,0.398,40.0,0.02,2.0,7.0,1.9
+Infab Semiconductor Pvt Ltd,2,Aerospace & Defense,Semiconductor,0.47581693518023105,0,0,0.459,68.0,0.195,4.0,11.0,2.7
+Hyperstrand technologies Pvt Ltd,2,Other,Manufacturing,0.14022154846124885,0,0,0.429,5.0,0.0,3.0,5.0,0.8
+Accelo Innovation Pvt Ltd,2,Other,Manufacturing,0.38627671929059904,0,0,0.429,30.0,0.4,6.0,2.0,
+Gudlyf Mobility Pvt Ltd,2,Logistics,Manufacturing,0.37346669837306545,0,0,0.235,73.0,0.0,3.0,5.0,0.93
+Asthra Medtech Pvt Ltd,2,HealthTech,AI/ML,0.3157155647792352,0,0,0.398,40.0,0.0,2.0,6.0,0.0
+RobotoAI Technologies Pvt Ltd,2,Logistics,Robotics,0.3591000212365051,0,0,0.209,45.0,0.18,16.0,2.0,
+Zeekers Technology Solutions Pvt Ltd,2,Aerospace & Defense,DeepTech,0.11635800614650581,0,0,0.447,0.0,0.134,4.0,2.0,
+Sekyo Innovations Private Limited,2,ConsumerTech,IoT,0.7167670261082907,1,1,0.81,100.0,10.0,1000.0,20.0,0.4
+Inferigence Quotient Pvt. Ltd.,2,Aerospace & Defense,AI/ML,0.3297004961330804,0,0,0.425,25.0,0.0,1.0,2.0,5.19
+MAKR MICROSYSTEMS PRIVATE LIMITED,2,CleanTech,Electronics,0.46040175329391014,0,1,0.643,68.0,0.0,0.0,5.0,1.35
+Tabs Learning Private Limited (bversity),2,Other,AI/ML,0.6268542865260203,1,1,0.576,14.3,2.0,120.0,67.0,1.5
+MERAS PLUGIN PRIVATE LIMITED,2,CleanTech,Electronics,0.8567754836206036,1,1,0.643,60.0,3.0,100.0,52.0,11.6
+Algorithm Health Pvt.Ltd,2,HealthTech,AI/ML,0.10861423220973782,0,0,0.398,0.0,0.0,2.0,5.0,0.0
+Savemom Private Limited,2,HealthTech,Electronics,0.4585753480700973,0,0,0.329,20.0,0.5,50.0,7.0,4.0
+Impensus Electronics Private Limited,2,AgriTech,Electronics,0.3336363076485718,0,0,0.478,17.0,0.75,20.0,2.0,1.0
+Indifoot Sports Private Limited,2,HealthTech,IoT,0.5688648317118244,1,1,0.527,20.0,0.22,230.0,50.0,
+Suind Autonomous Systems Private Limited,2,AgriTech,DroneTech,0.6316597398994402,1,1,0.618,32.41,0.41,163.0,15.0,5.5
+Proteger AI Pvt Ltd,2,HealthTech,AI/ML,0.5011423761423761,1,0,0.398,25.0,,,14.0,
+Growth Hacker Consulting Private Limited (Prodoc.ai),2,HealthTech,AI/ML,0.6471143839066289,1,0,0.398,25.68,0.72,42.0,50.0,3.45
+Nettoyer Automotives Pvt Ltd,2,CleanTech,DeepTech,0.3206653871778348,0,0,0.427,20.0,0.326,5.0,6.0,1.5
+Machphy Solutions Private Limited,2,Other,Manufacturing,0.7432444326675802,1,0,0.429,65.51,13.0,40.0,18.0,3.0
+Aegion Aerospace Private Limited,2,Aerospace & Defense,Manufacturing,0.3711242610008858,0,0,0.395,25.58,0.35,6.0,7.0,1.38
+Botpath Private Limited,2,Other,Robotics,0.3800799887162522,0,1,0.595,48.0,1.96,1.0,5.0,0.56
+BIGBUDDY TECHNOLOGY SOLUTIONS Private Limited,2,Other,AI/ML,0.4588698425308912,0,1,0.576,15.4,0.0,1500.0,12.0,0.63
+inGO Electric Private Limited,2,CleanTech,AI/ML,0.7943998334778243,1,1,0.614,45.25,1.61,387.0,20.0,4.64
+Sparshmind Innovations Private Limited,2,HealthTech,AR/VR,0.5555623818273447,1,1,0.554,20.13,37.0,26.0,13.0,2.0
+Oqlous AI Private Limited,2,EnterpriseTech,AI/ML,0.48131683498504396,0,0,0.389,16.0,2.6,50.0,12.0,0.5
+Easiofy Solutions Private Limited,2,HealthTech,DeepTech,0.5290911992736916,1,1,0.558,19.94,28.0,16.0,16.0,1.6
+Teralumen Solutions Private Limited,2,Aerospace & Defense,Electronics,0.6304054005364866,1,1,0.604,60.0,1.67,8.0,18.0,8.0
+Chimertech,2,AgriTech,Robotics,0.5394828911021906,1,1,0.657,8.0,0.986,100.0,30.0,3.98
+Unibose Technology Private Limited,2,CleanTech,Robotics,0.5588037570669576,1,1,0.708,36.0,0.88,6.0,16.0,8.6
+Welkinrim Technologies Private Limited,2,Aerospace & Defense,DroneTech,0.6648408994740787,1,0,0.341,21.0,7.5,20.0,15.0,4.8
+Wankel Energy Systems Private Limited,2,CleanTech,DeepTech,0.4349101297034028,0,0,0.427,41.5,0.036,2.0,2.0,9.0
+Suzhiyam Industrial Machines Private Limited,2,CleanTech,DeepTech,0.4820906321897729,0,0,0.427,50.0,0.47,30.0,15.0,0.29
+LFYD Services Private Limited,2,ConsumerTech,AI/ML,0.5160454353117936,1,1,0.668,13.89,0.18,150000.0,50.0,0.0
+FindYourFit,2,Other,AI/ML,0.48945412538715033,0,1,0.576,16.0,0.6,55000.0,5.0,0.77
+PARRALEL PLATFORM PRIVATE LIMITED,2,EnterpriseTech,AI/ML,0.46134247845344273,0,0,0.389,16.0,0.9,25.0,25.0,0.87
+CONSTEMS-AI SYSTEMS PVT LTD,2,EnterpriseTech,AI/ML,0.5767864529889939,1,0,0.389,66.98,4.316,11.0,2.0,12.0
+IFTS IT SOLUTION PVT LTD,2,EnterpriseTech,IoT,0.5059698749296312,1,1,0.618,10.0,10.8,2000.0,19.0,0.4
+Autotme Software Private Limited,2,EnterpriseTech,AI/ML,0.3812119241068349,0,0,0.389,10.0,0.6,250.0,12.0,0.28
+Zeuon.ai (Xfinito Biodesigns Private Limited),2,HealthTech,AI/ML,0.8186968219739755,1,0,0.398,60.0,,179.0,105.0,3.6
+Vigorus AI Private Limited (Chikitsa),2,HealthTech,AI/ML,0.3826793358738721,0,0,0.398,22.5,0.225,10.0,12.0,1.08
+ZipLip,2,Other,AI/ML,0.514263333298363,1,1,0.576,25.0,2.0,3000.0,5.0,0.85
+PCRA TECHNOLOGIES PVT LTD,2,HealthTech,AI/ML,0.43942929383004287,0,0,0.398,16.5,0.0,108.0,9.0,1.11
+Zeko AI,2,Other,AI/ML,0.6933246373872063,1,1,0.576,45.0,0.7,25.0,80.0,4.0
+Mestastop Solutions,2,HealthTech,AI/ML,0.5281042643163522,1,0,0.398,85.0,0.0394,3.0,25.0,17.05
+Chara Technologies,2,Other,DeepTech,0.7520949192297507,1,0,0.452,290.0,0.6085524,80.0,150.0,44.2
+VoiceOwl,2,EnterpriseTech,DeepTech,0.6076745513020023,1,0,0.493,50.0,1.2,,5.0,5.0
+Nostalgic Dust Private Limited (Ivory),2,HealthTech,AI/ML,0.6219020056098709,1,0,0.398,40.0,0.1046,100.0,20.0,8.0
+Quintrans,2,Other,DeepTech,0.28327443488271864,0,0,0.452,24.0,0.04,8.0,15.0,0.25
+Aignosis Artificial Intelligence Pvt. Ltd.,2,HealthTech,AI/ML,0.3264256319811875,0,0,0.398,25.0,0.0,,11.0,0.3
+Workroom,2,EnterpriseTech,AI/ML,0.44992577820293167,0,0,0.389,28.0,0.3248,5.0,10.0,4.5
+Indica Paxum (Science 101),2,HealthTech,Other,0.2817193094970873,0,0,0.373,20.0,0.0,0.0,2.0,1.36
+Exthalpy Technologies Pvt. Ltd.,2,EnterpriseTech,DeepTech,0.2717945461391154,0,0,0.493,10.0,0.0,67.0,2.0,
+Ignomagine Pvt Ltd,2,Logistics,Robotics,0.35825199163764926,0,0,0.209,35.0,0.24,5.0,8.0,
+Hoora Technologies Pvt Ltd,2,ConsumerTech,IoT,0.7021883773370884,1,1,0.81,40.0,10.88,200000.0,6.0,
+Mycronrf Technology Private Limited,2,Other,AI/ML,0.2398507997758934,0,1,0.576,6.0,0.0,6.0,10.0,
+Matwhiz Ingenuity Pvt Ltd,2,EnterpriseTech,DeepTech,0.1272111159751609,0,0,0.493,9.68,0.0,3.0,6.0,
+Astrasphere Solutions Pvt. Ltd.,2,Other,IoT,0.41790654899269136,0,1,0.565,30.0,0.0,60.0,2.0,
+SaleAssist,2,EnterpriseTech,AI/ML,0.6487554602668064,1,0,0.389,25.0,1.0,50.0,20.0,5.0
+Trusterra,2,CleanTech,AI/ML,0.690556569164192,1,1,0.614,40.0,0.56,550.0,17.0,6.0
+Reeudo Forex Services Private Limited,2,FinTech,AI/ML,0.8421590139479542,1,0,0.405,89.0,2.13,7000.0,20.0,6.33
+Grest (Radical Aftermarket Services Private Limited),2,CleanTech,Electronics,0.8482560103071227,1,1,0.643,67.0,3.0,300.0,300.0,3.97
+Spotsense,2,HealthTech,DeepTech,0.5774466991805612,1,1,0.558,31.5,0.87,76.0,13.0,1.4
+Battwheelz Mobility Solutions Pvt ltd,2,Other,Electronics,0.7068948594835354,1,0,0.383,80.0,5.0,8.0,32.0,2.0
+Hydrogreens Agri Solutions Private Limited,2,AgriTech,Manufacturing,0.5149459189721363,1,1,0.778,20.0,0.56,1000.0,12.0,2.42
+Krishigati Private Limited,2,AgriTech,Manufacturing,0.7110076025769644,1,1,0.778,60.0,0.99,12.0,26.0,7.31
+Waterfall Automation Private Limited,2,AgriTech,Manufacturing,0.5034893993915804,1,1,0.778,0.0,0.36,29.0,15.0,
+Biome Technologies Pvt Ltd.,2,AgriTech,IoT,0.6310039621341671,1,1,0.759,20.0,2.0,18911.0,32.0,2.18
+SNL INNOVATIONS PRIVATE LIMITED,2,AgriTech,Manufacturing,0.8374445363209407,1,1,0.778,80.0,5.15,40.0,300.0,4.8
+Mediklik Webhealth Private Limited,2,HealthTech,Electronics,0.5290282889533826,1,0,0.329,30.2675,0.0,3.0,13.0,2.35
+Mild Cares Private Limited,2,HealthTech,IoT,0.693293333676678,1,1,0.527,25.0,2.0,300000.0,20.0,1.9
+CLUIX Pvt. Ltd.,2,CleanTech,IoT,0.5522391690380234,1,1,0.588,42.0,1.36,21.0,9.0,1.35
+BabyCue Private Limited,2,HealthTech,AI/ML,0.25345189905115,0,0,0.398,8.0,0.0,1.0,10.0,1.63
+Gocarin Industries Pvt. Ltd.,2,AgriTech,IoT,0.6043963963219305,1,1,0.759,45.0,2.35,9200.0,7.0,0.71
+Utkal Genomics Private Limited,2,HealthTech,Manufacturing,0.35652690312306967,0,0,0.357,15.0,0.53255,42.0,7.0,0.68
+Ecodew,2,CleanTech,IoT,0.5013406868441017,1,1,0.588,25.0,1.65,222.0,6.0,0.97
+Vivifica Sustainable Solutions Private Limited,2,CleanTech,DeepTech,0.42919120636312386,0,0,0.427,28.0,0.14,10.0,10.0,1.19
+Heka Medicals India Pvt Ltd,2,HealthTech,DeepTech,0.6677894673929043,1,1,0.558,47.0,2.0,110.0,22.0,
+Bluestrix Solutions,2,HealthTech,Semiconductor,0.3566727239452509,0,0,0.306,50.0,0.08,27.0,6.0,0.4
+Astrophel Aerospace,2,Aerospace & Defense,DeepTech,0.5973902783222016,1,0,0.447,150.0,0.25,4.0,20.0,6.2
+AgCane Sciences & Services Pvt Ltd,2,AgriTech,DeepTech,0.369844623810255,0,1,0.653,0.0,0.83,7.0,6.0,0.0
+Hyperreality Technologies Pvt. Ltd,2,EnterpriseTech,AR/VR,0.35475326815930475,0,0,0.467,0.0,1.24,6.0,7.0,0.57
+Storeferry online services private limited,2,Logistics,AI/ML,0.34089055268004376,0,0,0.162,8.0,0.98,56.0,2.0,0.0
+BM Ecosustain Solutions Pvt. Ltd. (AgriSavant TM),2,AgriTech,AI/ML,0.2939615303113136,0,1,0.508,18.0,0.02,29.0,6.0,1.06
+ZERODRAG TECHNOLOGIES PRIVATE LIMITED,2,Aerospace & Defense,DroneTech,0.44610429879211544,0,0,0.341,40.0,0.01,50.0,7.0,2.48
+Living Things (iCapo Tech Private Limited),2,CleanTech,DeepTech,0.672003234010284,1,0,0.427,50.0,0.21,18.0,49.0,13.68
+Urvogelbio private Ltd,2,HealthTech,AI/ML,0.1827872669137265,0,0,0.398,11.0,0.0,1.0,2.0,1.15
+COMMON FLEET PRIVATE LIMITED,2,Logistics,DeepTech,0.5425815769503807,1,0,0.345,0.0,0.68,10000.0,5.0,0.0
+Dcluttr,2,Other,AI/ML,0.19970279754923947,0,1,0.576,15.0,0.0,5.0,7.0,0.39
+Heltar Technologies Private Limited,2,Logistics,AI/ML,0.4444325863360893,0,0,0.162,25.5,0.2,50.0,10.0,1.32
+Cautio,2,Other,AI/ML,0.7905928746862874,1,1,0.576,60.0,1.44,32.0,32.0,32.0
+Contrails AI,2,Other,AI/ML,0.37748531486138887,0,1,0.576,35.0,0.15,3.0,4.0,7.6
+Modus AI,2,FinTech,AI/ML,0.40212631036601076,0,0,0.405,32.35,0.0,3.0,5.0,4.2
+Arva Health,2,HealthTech,AI/ML,0.5143500914155243,1,0,0.398,13.73,0.05,2000.0,13.0,8.3
+Felis Leo Widgets Private Limited,2,CleanTech,Manufacturing,0.7319296045887806,1,1,0.58,55.0,0.0,14.0,40.0,5.0
+Akalan IT Solutions,2,Other,Electronics,0.40758500350921584,0,0,0.383,10.0,0.75,5.0,150.0,0.6
+Yespoho India Private Limited,2,EnterpriseTech,AI/ML,0.8510767101453376,1,0,0.389,50.0,19.6,,100.0,3.5
+Zipbolt Innovations Pvt Ltd,2,CleanTech,IoT,0.4234278389598945,0,1,0.588,32.0,0.26,5.0,35.0,0.48
+Techpanion,2,EnterpriseTech,AI/ML,0.5249430911471008,1,0,0.389,20.0,0.82,1000.0,4.0,4.0
+Mechinex Automation Private Limited,2,Other,AI/ML,0.3372326216454879,0,1,0.576,13.73,0.8,30.0,6.0,0.45
+SERRI TECH LABS PRIVATE LIMITED,2,EnterpriseTech,AI/ML,0.4956285438550254,0,0,0.389,10.0,2.22,108.0,12.0,1.0
+VOPTIMAISE CLIMATE TECH SOLUTIONS PRIVATE LIMITED,2,EnterpriseTech,AI/ML,0.176246480319514,0,0,0.389,15.0,0.0,3.0,8.0,0.28
+Cairovision Pvt Ltd,2,EnterpriseTech,DeepTech,0.6313606591200774,1,0,0.493,40.0,2.47,36.0,25.0,0.85
+Aerogravity Pvt. Ltd.,2,Aerospace & Defense,DroneTech,0.4741802089125288,0,0,0.341,75.0,0.29,7.0,32.0,0.175
+Epsum Labs Private Limtied,2,EnterpriseTech,IoT,0.48503110395597726,0,1,0.618,19.5,2.4,16.0,37.0,0.25
+Scraptechies Solutions Private Limited,2,Aerospace & Defense,Electronics,0.5410055780089561,1,1,0.604,20.0,0.78,29.0,16.0,0.8
+Spantrik private Limited,2,Aerospace & Defense,DeepTech,0.35293410293410293,0,0,0.447,65.0,0.0,0.0,3.0,0.37
+Ulai (Sashakti Ventures Pvt Ltd),2,EnterpriseTech,AI/ML,0.37188104286216944,0,0,0.389,10.0,2.52,12.0,12.0,0.35
+Treux.Ai Private Limited (TruSafe),2,HealthTech,AI/ML,0.3592689273088774,0,0,0.398,0.0,0.0,500.0,1.0,0.7
+Strangify Technologies Pvt Ltd,2,HealthTech,AI/ML,0.7166993373977292,1,0,0.398,39.83,1.25,21000.0,155.0,0.87
+Avika (Roopana digital private limited),2,HealthTech,AI/ML,0.3121704645994137,0,0,0.398,11.0,0.12,100.0,7.0,
